@@ -4,13 +4,13 @@
 
 # Senior Flutter Developer
 
-**Real-time fintech · Flutter architecture · Building with SwiftUI**
+**Real-time fintech · Flutter architecture · Native iOS with SwiftUI**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-155EEF?style=for-the-badge&logo=flutter&logoColor=white)](https://momen-dev.web.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/momenmuhammad01)
 [![Email](https://img.shields.io/badge/Email-102542?style=for-the-badge&logo=gmail&logoColor=white)](mailto:momenmuhammad01@gmail.com)
 
-[Production projects](#production-projects) · [Engineering work](#from-architecture-to-release) · [Public code](#on-my-workbench)
+[Production projects](#production-projects) · [Engineering work](#from-architecture-to-release) · [Public code](#selected-public-projects)
 
 </div>
 
@@ -92,14 +92,19 @@ I designed the shared Flutter data layer used by all four apps below. I also bui
 - **Native integration** · Built a Flutter plugin using MethodChannel to connect Dart to Kotlin and Swift implementations.
 - **Testing & delivery** · Write unit tests with Flutter’s testing tools. Work with GitHub Actions, Fastlane, Codemagic, App Store Connect, Google Play Console, and Firebase Crashlytics. Built an internal AI-assisted tool for release notes, versioning, and builds.
 
-## On my workbench
+## Selected public projects
 
 <table>
 <tr>
-<td colspan="2" valign="top">
-<h3>🎬 TMDA · Native iOS rebuild</h3>
-<p><img alt="In progress" src="https://img.shields.io/badge/In%20progress-007F73?style=flat-square"> <img alt="SwiftUI" src="https://img.shields.io/badge/SwiftUI-526581?style=flat-square&amp;logo=swift&amp;logoColor=white"> <img alt="MVVM" src="https://img.shields.io/badge/MVVM-526581?style=flat-square"></p>
-<p>I’m rebuilding my Flutter movie and TV discovery app in SwiftUI. The app uses TMDB to help people find titles and explore cast details, reviews, and trailers.</p>
+<td width="63%" valign="top">
+<h3>🎬 TMDA for iOS</h3>
+<p><img alt="Open source" src="https://img.shields.io/badge/Open%20source-007F73?style=flat-square"> <img alt="Swift 6" src="https://img.shields.io/badge/Swift%206-526581?style=flat-square&amp;logo=swift&amp;logoColor=white"> <img alt="SwiftUI" src="https://img.shields.io/badge/SwiftUI-526581?style=flat-square"> <img alt="MVVM" src="https://img.shields.io/badge/MVVM-526581?style=flat-square"></p>
+<p>A native iOS rebuild of my original Flutter movie and TV discovery app, with a feature-first MVVM architecture, the Repository Pattern and Swift Concurrency.</p>
+<p>The app includes a custom artwork caching and downsampling pipeline, TMDB authentication and Keychain-backed sessions, English and Arabic localization with RTL support, and 17 Swift Testing unit tests.</p>
+<p><a href="https://github.com/MomenMuhammad01/TMDA-IOS"><img alt="View repository" src="https://img.shields.io/badge/View%20repository-155EEF?style=flat-square&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/MomenMuhammad01/TMDA-IOS#showcase"><img alt="App showcase" src="https://img.shields.io/badge/App%20showcase-526581?style=flat-square&amp;logo=apple&amp;logoColor=white"></a></p>
+</td>
+<td width="37%" align="center" valign="middle">
+<a href="https://github.com/MomenMuhammad01/TMDA-IOS#showcase"><img src="https://raw.githubusercontent.com/MomenMuhammad01/TMDA-IOS/main/showcase/movies-home.png" alt="TMDA for iOS movies home" width="105"> <img src="https://raw.githubusercontent.com/MomenMuhammad01/TMDA-IOS/main/showcase/arabic-rtl.png" alt="TMDA for iOS Arabic right-to-left layout" width="105"></a>
 </td>
 </tr>
 </table>
@@ -111,7 +116,7 @@ I designed the shared Flutter data layer used by all four apps below. I also bui
 <td width="50%" valign="top">
 <h4>🎬 TMDA Flutter</h4>
 <p><img alt="Flutter" src="https://img.shields.io/badge/Flutter-007F73?style=flat-square&amp;logo=flutter&amp;logoColor=white"></p>
-<p>Browse and search movies and TV shows, then explore cast details, reviews, and trailers using the TMDB API. This is the original app behind the SwiftUI rebuild.</p>
+<p>Browse and search movies and TV shows, then explore cast details, reviews, and trailers using the TMDB API. This is the original Flutter edition of TMDA for iOS.</p>
 <p><a href="https://github.com/Bit-Camp-IO/TMDA-Flutter"><img alt="View repository" src="https://img.shields.io/badge/View%20repository-155EEF?style=flat-square&amp;logo=github&amp;logoColor=white"></a></p>
 </td>
 <td width="50%" valign="top">
