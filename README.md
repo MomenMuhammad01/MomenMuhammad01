@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/momenmuhammad01)
 [![Email](https://img.shields.io/badge/Email-102542?style=for-the-badge&logo=gmail&logoColor=white)](mailto:momenmuhammad01@gmail.com)
 
-[Production projects](#production-projects) · [Engineering work](#from-architecture-to-release) · [Public code](#selected-public-projects)
+[Production projects](#production-projects) · [Engineering work](#from-architecture-to-release) · [My recent work](#my-recent-work) · [Public code](#selected-public-projects)
 
 </div>
 
@@ -92,7 +92,7 @@ I designed the shared Flutter data layer used by all four apps below. I also bui
 - **Native integration** · Built a Flutter plugin using MethodChannel to connect Dart to Kotlin and Swift implementations.
 - **Testing & delivery** · Write unit tests with Flutter’s testing tools. Work with GitHub Actions, Fastlane, Codemagic, App Store Connect, Google Play Console, and Firebase Crashlytics. Built an internal AI-assisted tool for release notes, versioning, and builds.
 
-## Selected public projects
+## My recent work
 
 <table>
 <tr>
@@ -108,6 +108,8 @@ I designed the shared Flutter data layer used by all four apps below. I also bui
 </td>
 </tr>
 </table>
+
+## Selected public projects
 
 ### Personal Flutter apps
 
