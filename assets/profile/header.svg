@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="232" viewBox="0 0 1200 232" role="img" aria-labelledby="title desc">
+<title id="title">Mo'men Muhammad — Senior Flutter Developer</title>
+<desc id="desc">Real-time fintech, Flutter architecture and native iOS with SwiftUI.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080E18"/><stop offset="1" stop-color="#132035"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#027DFD" stop-opacity=".22"/><stop offset="1" stop-color="#027DFD" stop-opacity="0"/></radialGradient>
+<linearGradient id="line"><stop stop-color="#02569B"/><stop offset=".56" stop-color="#027DFD"/><stop offset="1" stop-color="#13B9FD"/></linearGradient>
+<clipPath id="clip"><rect x="1" y="1" width="1198" height="230" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="232" fill="url(#bg)"/>
+<ellipse cx="1110" cy="100" rx="340" ry="210" fill="url(#glow)"/>
+<g stroke="#13B9FD" stroke-opacity=".12" fill="none" stroke-width="1.5"><path d="M1050-20 915 115 1050 250M1100-20 965 115 1100 250M1150-20 1015 115 1150 250M1200-20 1065 115 1200 250M1250-20 1115 115 1250 250"/></g>
+<rect x="38" y="48" width="136" height="136" rx="27" fill="#0E1726" stroke="#294B70" stroke-width="1.5"/>
+<g transform="translate(50 60) scale(1.75)">
+  <defs>
+    <linearGradient id="flutter" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#02569B"/>
+      <stop offset=".58" stop-color="#027DFD"/>
+      <stop offset="1" stop-color="#13B9FD"/>
+    </linearGradient>
+  </defs>
+  <path d="M8 51V13h10l14 18 14-18h10v38H44V30L32 45 20 30v21z" fill="url(#flutter)"/>
+  <circle cx="53" cy="48" r="4" fill="#13B9FD"/>
+</g>
+<g font-family="Inter, Arial, Helvetica, sans-serif">
+<text x="209" y="85" fill="#F8FAFC" font-size="53" font-weight="700" letter-spacing="-1.4">Mo'men Muhammad</text>
+<text x="211" y="130" fill="#13B9FD" font-size="31" font-weight="600">Senior Flutter Developer</text>
+<text x="211" y="165" fill="#A5B2C6" font-size="24">Real-time fintech · Flutter architecture · Native iOS</text>
+</g>
+<rect x="38" y="212" width="1124" height="2.5" rx="1.25" fill="url(#line)" opacity=".85"/>
+</g>
+<rect x="1" y="1" width="1198" height="230" rx="18" fill="none" stroke="#304665" stroke-width="1.5"/>
+</svg>

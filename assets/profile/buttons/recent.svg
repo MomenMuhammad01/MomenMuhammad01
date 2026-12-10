@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="62" viewBox="0 0 145 31" role="img" aria-label="My recent work">
+<title>My recent work</title>
+<style>.surface{fill:#132035;stroke:#294B70}.label{fill:#E2E8F0}.glyph{color:#13B9FD;stroke:#13B9FD}@media(prefers-color-scheme:light){.surface{fill:#F1F5F9;stroke:#C7D6E7}.label{fill:#0F172A}.glyph{color:#02569B;stroke:#02569B}}</style>
+<rect class="surface" x=".5" y=".5" width="144" height="30" rx="7"/>
+<g class="glyph" transform="translate(10 7) scale(.85)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="5" y="1.5" width="10" height="17" rx="2"/><path d="M8 4h4M9 16h2"/></g>
+<text class="label" x="33" y="20" font-size="12" font-weight="600" font-family="Inter,Arial,Helvetica,sans-serif">My recent work</text>
+</svg>

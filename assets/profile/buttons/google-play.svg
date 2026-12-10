@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="62" viewBox="0 0 118 31" role="img" aria-label="Google Play">
+<title>Google Play</title>
+<style>.surface{fill:#132035;stroke:#294B70}.label{fill:#E2E8F0}.glyph{color:#13B9FD;stroke:#13B9FD}@media(prefers-color-scheme:light){.surface{fill:#F1F5F9;stroke:#C7D6E7}.label{fill:#0F172A}.glyph{color:#02569B;stroke:#02569B}}</style>
+<rect class="surface" x=".5" y=".5" width="117" height="30" rx="7"/>
+<g class="glyph" transform="translate(10 7) scale(.85)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 2 18 10 4 18z" fill="#13B9FD" stroke="none"/><path d="m4 2 8 8-8 8" stroke="#02569B"/><path d="m12 10 6 0" stroke="#A5F3FC"/></g>
+<text class="label" x="33" y="20" font-size="12" font-weight="600" font-family="Inter,Arial,Helvetica,sans-serif">Google Play</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="332" height="62" viewBox="0 0 166 31" role="img" aria-label="Production projects">
+<title>Production projects</title>
+<style>.surface{fill:#132035;stroke:#294B70}.label{fill:#E2E8F0}.glyph{color:#13B9FD;stroke:#13B9FD}@media(prefers-color-scheme:light){.surface{fill:#F1F5F9;stroke:#C7D6E7}.label{fill:#0F172A}.glyph{color:#02569B;stroke:#02569B}}</style>
+<rect class="surface" x=".5" y=".5" width="165" height="30" rx="7"/>
+<g class="glyph" transform="translate(10 7) scale(.85)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="2" y="5" width="16" height="12" rx="2"/><path d="M7 5V2h6v3M2 10h16M9 10v2h2v-2"/></g>
+<text class="label" x="33" y="20" font-size="12" font-weight="600" font-family="Inter,Arial,Helvetica,sans-serif">Production projects</text>
+</svg>
